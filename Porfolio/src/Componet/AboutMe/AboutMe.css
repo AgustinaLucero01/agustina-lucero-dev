@@ -1,0 +1,103 @@
+.Me {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    background-color: #020617;
+    overflow: hidden;
+    padding-top: 50px; 
+}
+
+
+.Me::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background-image: radial-gradient(#ffffff22 1px, transparent 1px);
+    background-size: 30px 30px;
+    pointer-events: none;
+}
+
+
+
+
+
+.Content-me {
+    position: relative;
+    z-index: 10;
+    width: fit-content; 
+    min-width: 400px;   
+    height: 90px;
+    background-color: #DBF723;
+    border-radius: 0 50px 50px 0; 
+    display: flex;
+    align-items: center;
+    padding-left: 50px; 
+    margin-bottom: 40px;
+}
+
+.Content-me h1 {
+    color: #020617;
+    font-size: 45px;
+    font-weight: 800;
+    font-style: italic;
+    margin: 0;
+}
+
+
+.Main-layout {
+    position: relative;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10%;
+    gap: 50px;
+}
+
+.About-me {
+    flex: 1; 
+    max-width: 600px;
+}
+
+.About-me p { 
+    color: #ffffff;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    font-style: italic;
+    font-weight: 500;
+}
+
+.img-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.img {
+    width: 350px;
+    height: 350px;
+    background-color: #ccc;
+    border-radius: 50%; 
+  
+    background-image: url('/Img/Foto-Agus.jpeg');
+    background-size: cover;
+
+}
+
+@media (max-width: 768px) {
+    .Me {
+        min-height: auto !important; 
+        height: auto !important;
+        padding-top: 40px;
+        padding-bottom: 40px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+   
+    .About-me p {
+        font-size: 14px; 
+    }
+}

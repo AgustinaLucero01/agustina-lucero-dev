@@ -1,0 +1,81 @@
+.projects-section {
+    background-color: #020617;
+    padding: 80px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* Título invertido (sale de la derecha) */
+.projects-header {
+    align-self: flex-end; /* Lo pega a la derecha */
+    background-color: #DBF723;
+    padding: 20px 80px;
+    border-radius: 50px 0 0 50px; /* Redondeado a la izquierda */
+    margin-bottom: 60px;
+}
+
+.projects-header h1 {
+    color: #020617;
+    font-size: 40px;
+    font-style: italic;
+    font-weight: 800;
+}
+
+/* Grilla de proyectos */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    width: 90%;
+    max-width: 1200px;
+}
+
+/* La tarjeta (Card) */
+.project-card {
+    background-color: #0f172a; /* Un azul un poco más claro que el fondo */
+    border-radius: 25px;
+    padding: 20px;
+    transition: transform 0.3s ease;
+    position: relative;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+}
+
+.project-image {
+    position: relative;
+    width: 100%;
+    height: 250px;
+    background-color: #ccc;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.project-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.project-info h3 {
+    color: white;
+    font-size: 22px;
+    margin: 0;
+}
+
+
+.project-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #dbf723;
+}

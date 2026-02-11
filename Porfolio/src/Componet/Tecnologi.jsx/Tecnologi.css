@@ -1,0 +1,83 @@
+
+.tech-section {
+    padding: 60px 20px;
+    background-color: #020617; /* Tu azul oscuro */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* El banner amarillo */
+.tech-title {
+    background-color: #DBF723;
+    width: 80%;
+    max-width: 900px;
+    height: 70px;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.tech-title h1 {
+    color: #020617;
+    font-style: italic;
+    font-weight: 800;
+    font-size: 35px;
+}
+
+/* Contenedor de iconos */
+.tech-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); 
+    gap: 40px; 
+    width: 80%;
+    max-width: 1000px;
+    justify-items: center; 
+}
+
+.tech-card {
+    position: relative; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease;
+}
+
+.tech-card img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    transition: filter 0.3s ease;
+}
+
+
+.tech-name {
+    position: absolute;
+    bottom: -25px; 
+    background-color: #DBF723;
+    color: #020617;
+    padding: 2px 10px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 700;
+    opacity: 0; 
+    transition: all 0.3s ease;
+    pointer-events: none;
+    white-space: nowrap;
+}
+
+
+.tech-card:hover {
+    transform: translateY(-10px); 
+}
+
+.tech-card:hover .tech-name {
+    opacity: 1; 
+    bottom: -10px; 
+}
+
+.tech-card:hover img {
+    filter: drop-shadow(0 0 10px #dbf72366); 
+}

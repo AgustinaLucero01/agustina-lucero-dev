@@ -1,0 +1,112 @@
+/* Fondo oscuro translúcido */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10000; /* Por encima de todo */
+}
+
+/* Caja del modal */
+.modal-content {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 500px;
+    position: relative;
+    text-align: center;
+    color: #020617;
+}
+
+.close-btn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 24px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.modal-content h2 { font-style: italic; margin-bottom: 20px; }
+
+.modal-tags {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.tag {
+    background: #DBF723;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+
+
+.modal-actions {
+    display: flex;
+    justify-content: space-around;
+    gap: 15px; 
+    margin-top: 30px;
+    width: 100%; 
+}
+
+.modal-actions a{
+    text-decoration: none;
+    color: #020617;
+}
+
+.action-btn {
+    
+    box-sizing: border-box; 
+    
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    
+    min-width: 150px; 
+    height: 45px;
+    
+    border: 2px solid #020617;
+    background-color: transparent;
+    border-radius: 20px; 
+    
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+}
+
+.action-btn:hover {
+    background-color: #020617;
+    color: white;
+
+}
+
+.modal-content {
+    animation: fadeInDown 0.4s ease-out;
+}
+
+.git{
+    margin-right: 5px;
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
